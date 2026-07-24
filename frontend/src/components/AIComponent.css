@@ -1,0 +1,93 @@
+/* General Container for AIComponent */
+.ai-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Sidebar Styles */
+.quickmate-sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 250px;
+  height: 100%;
+  background: #6A4CFF; /* Purple color */
+  color: white;
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.quickmate-sidebar h2 {
+  margin-bottom: 15px;
+}
+
+.quickmate-sidebar ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.quickmate-sidebar ul li {
+  margin-bottom: 10px;
+}
+
+/* Page Transition Styles */
+.page-enter {
+  opacity: 0;
+  transform: translateX(-100%);
+}
+
+.page-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.page-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.page-exit-active {
+  opacity: 0;
+  transform: translateX(100%);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+/* Main Content Section */
+.main-content {
+  margin-left: 250px; /* Allow space for the sidebar */
+  padding: 20px;
+  flex-grow: 1;
+}
+
+/* Search Bar Styles */
+.search-bar {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6A4CFF; /* Match your website color */
+  padding: 10px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 300px;
+}
+
+.search-bar input {
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  flex-grow: 1;
+}
+
+.search-bar .search-btn {
+  background: #FF6A00; /* Orange color */
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 25px;
+  cursor: pointer;
+}

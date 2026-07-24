@@ -1,0 +1,437 @@
+body {
+  background: #fdf8f3;
+  color: #2b2d42;
+  font-family: Arial, sans-serif;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+/* ---------- Public Home Theme ---------- */
+
+.home-hero-section {
+  background:
+    radial-gradient(circle at top left, rgba(245, 219, 200, 0.65) 0%, rgba(255, 255, 255, 0.92) 30%, transparent 55%),
+    linear-gradient(135deg, #fdf8f3 0%, #f8f1ea 45%, #f6ede7 100%);
+}
+
+.home-hero-badge {
+  background: rgba(181, 101, 118, 0.12);
+  color: #7f5539;
+  border: 1px solid rgba(181, 101, 118, 0.14);
+}
+
+.home-feature-section {
+  background: #ffffff;
+}
+
+.home-stats-section {
+  background: linear-gradient(135deg, #fbf4ee 0%, #f6eee8 100%);
+}
+
+.home-cta-section {
+  background: linear-gradient(135deg, #ffffff 0%, #fbf5f0 100%);
+}
+
+.home-cta-card {
+  background: linear-gradient(135deg, #ffffff 0%, #fdf7f1 100%);
+}
+
+.home-mini-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(43, 45, 66, 0.05);
+  padding: 18px 14px;
+}
+
+.hero-image {
+  max-height: 420px;
+  object-fit: cover;
+}
+
+.home-collage-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-rows: 220px 220px 160px;
+  gap: 18px;
+}
+
+.collage-card {
+  overflow: hidden;
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(43, 45, 66, 0.08);
+}
+
+.collage-tall {
+  grid-row: span 2;
+}
+
+.collage-wide {
+  grid-column: span 2;
+}
+
+.collage-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.collage-card:hover .collage-img {
+  transform: scale(1.04);
+}
+
+.feature-card {
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(43, 45, 66, 0.08);
+}
+
+/* ---------- Auth Pages ---------- */
+
+.auth-page-bg {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(rgba(30, 20, 18, 0.48), rgba(30, 20, 18, 0.48)),
+    url('https://images.unsplash.com/photo-1505576399279-565b52d4ac71?auto=format&fit=crop&w=1400&q=80');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: white;
+  border-radius: 20px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.22);
+}
+
+.glass-card .form-label,
+.glass-card h2,
+.glass-card p,
+.glass-card .text-muted {
+  color: white !important;
+}
+
+.glass-card .form-control {
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  border-radius: 12px;
+  min-height: 46px;
+}
+
+.glass-card .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(181, 101, 118, 0.14);
+}
+
+/* ---------- Private Premium Theme ---------- */
+
+.private-page-bg {
+  background: linear-gradient(180deg, #fdf8f3 0%, #f7f0e8 100%);
+}
+
+.premium-sidebar {
+  background: linear-gradient(180deg, #2b2d42 0%, #5a3d31 55%, #b56576 100%);
+  box-shadow: 8px 0 26px rgba(43, 45, 66, 0.16);
+}
+
+.premium-topbar {
+  background: rgba(253, 248, 243, 0.84);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(43, 45, 66, 0.08);
+}
+
+.premium-page-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  min-height: 230px;
+  display: flex;
+  align-items: end;
+  padding: 28px;
+  color: white;
+  box-shadow: 0 16px 36px rgba(43, 45, 66, 0.14);
+  background-size: cover;
+  background-position: center;
+}
+
+.premium-page-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(43, 45, 66, 0.45) 0%,
+    rgba(90, 61, 49, 0.48) 55%,
+    rgba(181, 101, 118, 0.45) 100%
+  );
+}
+
+.premium-page-banner > * {
+  position: relative;
+  z-index: 1;
+}
+
+.premium-card {
+  border: none;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ffffff 0%, #fdf7f1 100%);
+  box-shadow: 0 14px 32px rgba(43, 45, 66, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.premium-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(43, 45, 66, 0.12);
+}
+
+.premium-stat-card {
+  border: none;
+  border-radius: 22px;
+  background: linear-gradient(135deg, #ffffff 0%, #fbf1ea 45%, #fdf7f1 100%);
+  box-shadow: 0 14px 32px rgba(43, 45, 66, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.premium-stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px rgba(43, 45, 66, 0.12);
+}
+
+.premium-table thead th {
+  color: #7a6c64;
+  font-weight: 600;
+  border-bottom: 1px solid rgba(43, 45, 66, 0.10);
+}
+
+.premium-table tbody tr:hover {
+  background: #fff5ef;
+}
+
+.sidebar-link-premium {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.sidebar-link-premium:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: translateX(4px);
+}
+
+.metric-charcoal {
+  color: #2b2d42;
+}
+
+.metric-gold {
+  color: #d4a373;
+}
+
+.metric-rose {
+  color: #b56576;
+}
+
+.metric-brown {
+  color: #7f5539;
+}
+
+.soft-input {
+  border-radius: 14px;
+  border: 1px solid rgba(43, 45, 66, 0.12);
+  min-height: 46px;
+}
+
+.soft-input:focus {
+  border-color: rgba(181, 101, 118, 0.35);
+  box-shadow: 0 0 0 0.2rem rgba(181, 101, 118, 0.10);
+}
+
+.soft-btn-primary {
+  background: linear-gradient(135deg, #7f5539 0%, #b56576 100%);
+  border: none;
+  color: white;
+}
+
+.soft-btn-primary:hover {
+  color: white;
+  opacity: 0.95;
+}
+
+.soft-btn-outline {
+  border: 1px solid rgba(43, 45, 66, 0.18);
+  color: #2b2d42;
+  background: white;
+}
+
+.soft-btn-outline:hover {
+  background: #faf2ec;
+  color: #2b2d42;
+}
+
+.page-section-gap {
+  margin-top: 1.5rem;
+}
+
+/* ---------- Page Banner Images ---------- */
+
+.banner-dashboard {
+  background-image: url('https://corecalisthenics.com/wp-content/uploads/2024/11/1526307557080.jpeg');
+}
+
+
+.banner-profile {
+  background-image: url('https://t3.ftcdn.net/jpg/01/19/10/50/360_F_119105017_fvaI0vIf10n6WmvCTnlHtO5sBxZaEcxk.jpg');
+}
+
+.banner-bmi {
+  background-image: url('https://static.vecteezy.com/system/resources/previews/016/828/833/original/bmi-classification-chart-measurement-woman-colorful-infographic-with-ruler-female-body-mass-index-scale-collection-from-underweight-to-overweight-fit-person-different-weight-level-eps-vector.jpg');
+}
+
+.banner-diet {
+  background-image: url('https://max-website20-images.s3.ap-south-1.amazonaws.com/Balanced_Diet_Chart_d4b91420ce.jpg');
+}
+
+.banner-workout {
+  background-image: url('https://images.unsplash.com/photo-1599058917212-d750089bc07e?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+}
+
+.banner-progress {
+  background-image: url('https://www.shutterstock.com/image-photo/hand-points-upwards-towards-arrows-260nw-2572315667.jpg');
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 991px) {
+  .home-collage-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 220px 220px 180px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 575px) {
+  .home-collage-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: 220px 220px 220px 220px;
+  }
+
+  .collage-tall,
+  .collage-wide {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}
+
+
+
+
+
+
+
+
+/* Add this to chat.css or include it directly in the component's style */
+.chat-box {
+  max-height: 300px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+  background-color: #f9f9f9;  /* Light background for the chat box */
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: inset 0 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  max-width: 80%;
+}
+
+.message.user {
+  background-color: #198754; /* Dark green for user */
+  color: white;
+  text-align: right;
+}
+
+.message.ai {
+  background-color: #e9ecef; /* Light grey for AI messages */
+  color: black;
+}
+
+.input-group {
+  position: relative;
+}
+
+.form-control {
+  border-radius: 30px;
+  padding-left: 15px;
+}
+
+.btn-primary {
+  border-radius: 30px;
+  margin-left: 10px;
+  padding: 10px 20px;
+}
+
+
+
+
+
+
+
+/* Frontend/src/styles.css or your global CSS */
+.fade-enter {
+  opacity: 0;
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transition: opacity 300ms ease-in;
+}
+
+.fade-exit {
+  opacity: 1;
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transition: opacity 300ms ease-in;
+}
+
+
+
+
+.fade-enter {
+  opacity: 0;
+  transform: translateY(8px);
+}
+
+.fade-enter-active {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
+.fade-exit {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fade-exit-active {
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 300ms ease, transform 300ms ease;
+}
+
