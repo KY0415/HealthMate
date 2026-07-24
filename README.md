@@ -213,6 +213,8 @@ This project was developed as a Final Year Project focusing on the integration o
 
 **Yeasin Arafat**
 
+**Sajid Jahan**
+
 ICT Undergraduate Student
 Mawlana Bhashani Science and Technology University (MBSTU)
 
